@@ -1,2 +1,2 @@
 # Mesitis backend
-## 1. How to install
+## 1. Installation and COnfiguration
