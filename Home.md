@@ -1,2 +1,2 @@
 # Mesitis backend
-[1. Installation and configuration](https://github.com/dunice-igort/development/wiki/1.-Installation-and-configuration)
+[Installation and configuration RoR](https://github.com/dunice-igort/development/wiki/1.-Installation-and-configuration)
