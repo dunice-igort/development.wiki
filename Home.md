@@ -10,7 +10,7 @@ Please, make your marks, if you notice some issues.
 
 RVM 1.28.0
 
-Ruby 2.1.1p76
+Ruby 2.3.1p76
 
 Rails 4.1.1
 
